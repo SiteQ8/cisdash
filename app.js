@@ -107,7 +107,8 @@ function showFrameworks() {
 }
 
 /* ---------- report ---------- */
-const today = () => new Date().toISOString().split('T')[0];
+// The date where the visitor is. In UTC it would still be yesterday in Kuwait until three in the morning
+const today = () => { const d = new Date(); return [d.getFullYear(), d.getMonth() + 1, d.getDate()].map((n) => String(n).padStart(2, '0')).join('-'); };
 function day(iso) {
   const date = new Date(`${iso}T00:00`);
   return Number.isNaN(date.getTime()) ? safe(iso) : date.toLocaleDateString(say('ar-KW-u-nu-latn', 'en-GB'), { day: 'numeric', month: 'long', year: 'numeric' });
