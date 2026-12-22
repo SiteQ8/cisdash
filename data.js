@@ -67,7 +67,7 @@ const frameworks = [
       'A.8.13': ['النسخ الاحتياطي للمعلومات', 'Information backup'],
       'A.8.15': ['التسجيل', 'Logging'],
       'A.8.16': ['أنشطة المراقبة', 'Monitoring activities'],
-      'A.8.17': ['مزامنة الساعة', 'Clock synchronization'],
+      'A.8.17': ['مزامنة الساعات', 'Clock synchronization'],
       'A.8.19': ['تثبيت البرمجيات على الأنظمة التشغيلية', 'Installation of software on operational systems'],
       'A.8.20': ['أمن الشبكات', 'Networks security'],
       'A.8.22': ['فصل الشبكات', 'Segregation of networks'],
