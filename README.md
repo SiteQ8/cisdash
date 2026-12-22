@@ -9,7 +9,7 @@
 
 # CISDash
 
-A dashboard for the 18 CIS Controls. Tick 59 short checks and it shows the state of each control, a score, the checks still open and how far the work takes you in PCI DSS 3.2.1 and ISO/IEC 27001:2013. It runs in the browser, in English and Arabic, and nothing you enter leaves the page.
+A dashboard for the 18 CIS Controls. Tick 59 short checks and it shows the state of each control, a score, the checks still open and how far the work takes you in PCI DSS 4.0.1, ISO/IEC 27001:2022, SWIFT CSCF v2026 and the framework of the Central Bank of Kuwait (CORF 1.0). It runs in the browser, in English and Arabic, and nothing you enter leaves the page.
 
 Use it at https://siteq8.github.io/cisdash/
 
@@ -19,7 +19,7 @@ Use it at https://siteq8.github.io/cisdash/
 
 - **Overview.** One ring for each control, which fills as its checks are ticked. Below are the figures for the other frameworks and the assessments you saved before.
 - **Checklist.** Three or four checks for each control. Search it, or show only the controls in one state.
-- **Other frameworks.** Every requirement in the list with the controls that serve it, so that one piece of work counts wherever it applies.
+- **Other frameworks.** Every requirement that the controls touch, with its title and the controls behind it, so that one piece of work counts wherever it applies.
 - **Report.** The score and the open checks on a page to print or save as PDF, a CSV table, and a JSON file with all your work. The page stores nothing by itself: open the file at the next assessment and the overview shows how the score has moved.
 
 An example fills the dashboard with made up answers, for a first look.
@@ -48,8 +48,8 @@ Then open http://localhost:8000. There is no build step and nothing to install. 
 ## Limits
 
 - This is a short list. To record the state of all 153 safeguards use the [CIS Audit Tool](https://siteq8.github.io/CIS-Audit-Tool/).
-- The framework numbers belong to the two editions named above, which PCI DSS 4.0.1 and ISO/IEC 27001:2022 have replaced. The current numbers, with those of SWIFT and of the Central Bank of Kuwait, are in the [Sadu](https://sadu.3li.info/) register.
-- The figures for the frameworks do not measure compliance with them.
+- The numbers and short titles of the frameworks are those of the [Sadu](https://sadu.3li.info/) register, which holds the CBK framework in full. Those of CORF are areas of its cyber resilience baselines.
+- The comparison with the CIS Controls is the author's own analysis, not an official mapping by any of these bodies, and it lists only the requirements that the controls touch. CIS publishes [mappings of its own](https://www.cisecurity.org/cybersecurity-tools/mapping-compliance/mapping-and-compliance-with-the-cis-controls), safeguard by safeguard, PCI DSS and ISO/IEC 27001 among them. The figures do not measure compliance.
 
 <!-- about -->
 ## The author and the book
@@ -58,11 +58,11 @@ Then open http://localhost:8000. There is no build step and nothing to install. 
 
 CISDash is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When a control changes, its checks are revised here first, and what the book says about self assessment is read against them. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The checks here follow every revision of the CIS Controls, and what the book says about self-assessment follows the checks. It adds:
 
 - One control that serves several requirements, so that the work is done once (chapter 4, Laws, Regulations, and Standards)
 - A score followed from one assessment to the next, not read once and forgotten (chapter 5, Principles of Security Engineering and Risk)
-- 59 checks readers can put to their own organization before an auditor does (chapter 20, Offensive Security and Assurance)
+- The CIS Controls set against what is asked of banks in Kuwait (chapter 17, Financial Services Security)
 
 The [About page](https://siteq8.github.io/cisdash/about/) shows where each of these lands in the book.
 
@@ -74,17 +74,17 @@ The [About page](https://siteq8.github.io/cisdash/about/) shows where each of th
 
 <a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-لوحة متابعة تجيب فيها عن 59 بندا قصيرا، فترى حالة كل ضابط من ضوابط CIS الثمانية عشر وما وصلت إليه المتطلبات التي يخدمها.
+لوحة متابعة تجيب فيها عن 59 بندا قصيرا من ضوابط CIS، فترى إلى أين وصلت مؤسستك في PCI DSS وISO/IEC 27001 وSWIFT وإطار بنك الكويت المركزي.
 
 أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-حين يتغير ضابط تراجع بنوده هنا أولا، ثم تراجع عليها قوائم التحقق في آخر فصول الكتاب.
+ما يتغير من بنود هذه اللوحة بعد كل تعديل في ضوابط CIS يتغير كذلك في قوائم التحقق في آخر فصول الكتاب.
 
 - متابعة النتيجة من تقييم إلى الذي يليه بدل تقييم سنوي يقرأ وينسى (الفصل 3، إدارة المخاطر)
-- ضابط واحد يخدم أكثر من متطلب، فيعمل مرة ويحسب مرات (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
-- 59 بندا يقيس بها القارئ مؤسسته قبل أن يأتي المدقق (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
+- ضابط واحد يخدم أكثر من متطلب، فيطبق مرة ويحسب مرات (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
+- مقابلة ضوابط CIS مع ما يطلب من البنوك في الكويت (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
 
 في [صفحة عن الأداة](https://siteq8.github.io/cisdash/about/ar/) موضع كل إضافة من فصول الكتاب.
 
@@ -95,4 +95,4 @@ The [About page](https://siteq8.github.io/cisdash/about/) shows where each of th
 
 ## License
 
-The code is under the [MIT License](LICENSE). CIS Controls, PCI DSS and ISO/IEC 27001 belong to their owners. This project is independent and is not affiliated with any of them.
+The code is under the [MIT License](LICENSE). CIS Controls, PCI DSS, ISO/IEC 27001, SWIFT CSCF and CORF belong to their owners. This project is independent and is not affiliated with any of them.
