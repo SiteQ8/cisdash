@@ -125,7 +125,7 @@ tbody th { font-weight: 400; }
 .needs.bare tbody th { width: 110px; }
 .needs tbody bdi { color: var(--mint); font-weight: 600; }
 .needs td:last-child { width: 20%; padding-inline-end: 0; }
-.needs td li span { color: var(--soft); font-size: .9375rem; }
+.needs td li span { color: var(--soft); font-size: .9375rem; white-space: nowrap; }
 .needs .bar { margin-top: 4px; }
 
 .paper { margin-top: 28px; padding: 40px; background: var(--paper); color: var(--paper-ink); }
@@ -165,6 +165,11 @@ tbody th { font-weight: 400; }
   h1 { font-size: 1.625rem; }
   .board { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; }
   .first .btn { flex: 1 1 auto; }
+  .tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tab { padding-inline: 8px; }
+  .paper dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+  .paper td:empty { display: none; }
+  .paper td[data-label]:not(:empty)::before { content: attr(data-label); display: block; color: var(--paper-soft); }
   .find > div { flex: 1 1 100%; }
   .paper { margin-inline: -16px; padding: 28px 16px; }
   .needs, .needs tbody, .needs tr, .needs tbody th, .needs td, .paper table, .paper tbody, .paper tr, .paper tbody th, .paper td { display: block; width: auto !important; }
@@ -178,6 +183,7 @@ tbody th { font-weight: 400; }
   .side, .foot, .toast, #report > h1, #report > .first, #report > .lead, .sq { display: none !important; }
   html, body, main { display: block; width: auto; padding: 0; background: none; font-size: 9.5pt; }
   .paper { margin: 0; padding: 0; background: none; }
+  .paper dl { gap: 10px 22px; }
   .paper th, .paper td { padding: 5px 8px; }
   tr { break-inside: avoid; }
 }

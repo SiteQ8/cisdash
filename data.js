@@ -148,7 +148,7 @@ const controls = [
       { en: 'A detailed inventory of all enterprise assets is kept', ar: 'يوجد جرد مفصل لكل أصول المؤسسة' },
       { en: 'An active discovery tool finds the assets on the network', ar: 'أداة اكتشاف نشطة تحدد الأصول على الشبكة' },
       { en: 'Unauthorized assets are dealt with', ar: 'تعالج الأصول غير المصرح بها' },
-      { en: 'DHCP logs are used to update the inventory', ar: 'يحدث الجرد من سجلات DHCP' }
+      { en: 'DHCP logs are used to update the inventory', ar: 'تستخدم سجلات DHCP في تحديث الجرد' }
     ]
   },
   {
@@ -157,7 +157,7 @@ const controls = [
     checks: [
       { en: 'A detailed inventory of licensed software is kept', ar: 'يوجد جرد مفصل للبرمجيات المرخصة' },
       { en: 'Only authorized software is installed', ar: 'لا يثبت من البرمجيات إلا المصرح به' },
-      { en: 'Applications run from an allowlist on all assets', ar: 'تعمل التطبيقات من قائمة سماح على كل الأصول' }
+      { en: 'Applications run from an allowlist on all assets', ar: 'لا تعمل على الأصول إلا التطبيقات المدرجة في قائمة السماح' }
     ]
   },
   {
@@ -176,7 +176,7 @@ const controls = [
     checks: [
       { en: 'There is a secure configuration process', ar: 'يوجد إجراء للتهيئة الآمنة' },
       { en: 'Endpoints lock the session automatically', ar: 'تقفل الجلسات آليا على أجهزة المستخدمين' },
-      { en: 'A firewall runs on the servers and is managed', ar: 'يعمل جدار حماية على الخوادم ويدار' }
+      { en: 'A firewall runs on the servers and is managed', ar: 'على الخوادم جدار حماية تدار قواعده' }
     ]
   },
   {
@@ -230,7 +230,7 @@ const controls = [
     id: 10, en: 'Malware Defenses', ar: 'الحماية من البرمجيات الخبيثة',
     refs: { pci: ['5.2', '5.3'], iso: ['A.8.7'], swift: ['6.1'], corf: ['5.3.1', '5.4.2'] },
     checks: [
-      { en: 'Anti-malware software is installed and maintained', ar: 'برنامج مكافحة البرمجيات الخبيثة مثبت ويحدث' },
+      { en: 'Anti-malware software is installed and maintained', ar: 'برنامج مكافحة البرمجيات الخبيثة مثبت ومحدث' },
       { en: 'Malware signatures update automatically', ar: 'تحدث بصمات البرمجيات الخبيثة آليا' },
       { en: 'Autorun and autoplay are off for removable media', ar: 'التشغيل التلقائي للوسائط المحمولة معطل' }
     ]
@@ -257,7 +257,7 @@ const controls = [
     id: 13, en: 'Network Monitoring and Defense', ar: 'مراقبة الشبكة والدفاع عنها',
     refs: { pci: ['10.4', '11.5'], iso: ['A.8.16', 'A.8.22'], swift: ['6.4', '6.5'], corf: ['5.3.2', '5.12.2'] },
     checks: [
-      { en: 'Security alerts come together in one place', ar: 'تجمع التنبيهات الأمنية في مكان واحد' },
+      { en: 'Security alerts are collected in one place', ar: 'تجمع التنبيهات الأمنية في مكان واحد' },
       { en: 'A network intrusion detection system is in use', ar: 'يستخدم نظام لكشف التسلل على الشبكة' },
       { en: 'Traffic between network segments is filtered', ar: 'ترشح الحركة بين أجزاء الشبكة' }
     ]
@@ -267,7 +267,7 @@ const controls = [
     refs: { pci: ['12.6'], iso: ['A.6.3'], swift: ['7.2'], corf: ['4.5.2'] },
     checks: [
       { en: 'There is a security awareness program', ar: 'يوجد برنامج للتوعية الأمنية' },
-      { en: 'Staff are trained to recognize social engineering', ar: 'يتدرب العاملون على التعرف على الهندسة الاجتماعية' },
+      { en: 'Staff are trained to recognize social engineering', ar: 'يتدرب العاملون على كشف الهندسة الاجتماعية' },
       { en: 'Staff are trained on good authentication practice', ar: 'يتدرب العاملون على المصادقة السليمة' }
     ]
   },
@@ -286,14 +286,14 @@ const controls = [
     checks: [
       { en: 'There is a secure application development process', ar: 'يوجد إجراء للتطوير الآمن للتطبيقات' },
       { en: 'The security of applications is tested', ar: 'يختبر أمن التطبيقات' },
-      { en: 'Builds use the security features of current compilers and linkers', ar: 'تفعل خصائص الأمان في أدوات بناء البرامج (compiler وlinker)' }
+      { en: 'Builds use the security features of current compilers and linkers', ar: 'خصائص الأمان مفعلة في أدوات بناء البرامج (compiler وlinker)' }
     ]
   },
   {
     id: 17, en: 'Incident Response Management', ar: 'إدارة الاستجابة للحوادث',
     refs: { pci: ['12.10'], iso: ['A.5.24', 'A.5.26', 'A.5.27', 'A.6.8'], swift: ['7.1'], corf: ['5.12.3', '9.2.2'] },
     checks: [
-      { en: 'Someone is named to manage incidents', ar: 'يوجد من كلف بإدارة الحوادث' },
+      { en: 'Someone is named to manage incidents', ar: 'لإدارة الحوادث مسؤول محدد' },
       { en: 'There is an incident response process', ar: 'يوجد إجراء للاستجابة للحوادث' },
       { en: 'Incident response is exercised regularly', ar: 'تجرى تمارين دورية على الاستجابة للحوادث' }
     ]

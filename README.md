@@ -22,7 +22,7 @@ Use it at https://siteq8.github.io/cisdash/
 - **Other frameworks.** Every requirement that the controls touch, with its title and the controls behind it, so that one piece of work counts wherever it applies.
 - **Report.** The score and the open checks on a page to print or save as PDF, a CSV table, and a JSON file with all your work. The page stores nothing by itself: open the file at the next assessment and the overview shows how the score has moved.
 
-An example fills the dashboard with made up answers, for a first look.
+An example fills the dashboard with made-up answers, for a first look.
 
 ## How the figures are worked out
 

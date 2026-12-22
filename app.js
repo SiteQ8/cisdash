@@ -66,7 +66,7 @@ function showOverview() {
   $('board').innerHTML = controls.map((c) => `<li><button type="button" data-go="${c.id}">${ring(c)}<span>${c[lang]}</span><small>${states[work[c.id].state][lang]}</small></button></li>`).join('');
   $('reach').innerHTML = frameworks.map((f) => `<button type="button" class="reach" data-framework="${f.id}"><span>${f.name}</span><b>${reachOf(f)}%</b><i class="bar"><i style="transform:scaleX(${reachOf(f) / 100})"></i></i></button>`).join('');
   $('history').innerHTML = past.length
-    ? `<ul class="past">${past.slice(-8).reverse().map((h) => `<li><span>${safe(h.date)}</span><span>${say(`${Number(h.assessed)} من 18 ضابطا`, `${Number(h.assessed)} of 18 assessed`)}</span><b>${Number(h.score)}%</b></li>`).join('')}</ul>`
+    ? `<ul class="past">${past.slice(-8).reverse().map((h) => `<li><span>${day(h.date)}</span><span>${say(`${Number(h.assessed)} من 18 ضابطا`, `${Number(h.assessed)} of 18 assessed`)}</span><b>${Number(h.score)}%</b></li>`).join('')}</ul>`
     : `<p class="under">${say('احفظ عملك في ملف بعد كل تقييم، ثم افتحه في المرة القادمة فترى هنا كيف تغيرت النتيجة.', 'Save your work to a file after each assessment. Open it next time and you see here how the score has changed.')}</p>`;
 }
 
@@ -101,18 +101,22 @@ function showFrameworks() {
     <thead><tr><th scope="col">${say('المتطلب', 'Requirement')}</th><th scope="col">${say('ضوابط CIS التي تخدمه', 'CIS Controls behind it')}</th><th scope="col">${say('ما وصلت إليه', 'How far')}</th></tr></thead>
     <tbody>${requirements(f).map((r) => `<tr>
       <th scope="row"><bdi>${r.ref}</bdi> ${titleOf(f, r.ref)}</th>
-      <td><ul>${r.behind.map((c) => `<li>${c.id}. ${c[lang]} <span>${states[work[c.id].state][lang]}</span></li>`).join('')}</ul></td>
+      <td><ul>${r.behind.map((c) => `<li>${c.id}. ${c[lang]}${say('،', ',')} <span>${states[work[c.id].state][lang].toLowerCase()}</span></li>`).join('')}</ul></td>
       <td><b>${r.value}%</b><i class="bar"><i style="transform:scaleX(${r.value / 100})"></i></i></td>
     </tr>`).join('')}</tbody>`;
 }
 
 /* ---------- report ---------- */
 const today = () => new Date().toISOString().split('T')[0];
+function day(iso) {
+  const date = new Date(`${iso}T00:00`);
+  return Number.isNaN(date.getTime()) ? safe(iso) : date.toLocaleDateString(say('ar-KW-u-nu-latn', 'en-GB'), { day: 'numeric', month: 'long', year: 'numeric' });
+}
 
 function showReport() {
   $('paper').innerHTML = `
     <h2>${say('تقييم ضوابط CIS', 'CIS Controls assessment')}</h2>
-    <p>${isExample ? say('إجابات مثال، ', 'Example answers, ') : ''}<bdi>${today()}</bdi></p>
+    <p>${isExample ? say('إجابات للمثال، ', 'Example answers, ') : ''}${day(today())}</p>
     <dl>
       <div><dt>${say('النتيجة', 'Score')}</dt><dd>${score()}%</dd></div>
       <div><dt>${say('ضوابط لها تقييم', 'Controls assessed')}</dt><dd>${say(`${assessed()} من 18`, `${assessed()} of 18`)}</dd></div>
@@ -120,7 +124,7 @@ function showReport() {
     </dl>
     <table>
       <thead><tr><th scope="col">${say('الضابط', 'Control')}</th><th scope="col">${say('الحالة', 'State')}</th><th scope="col">${say('البنود الباقية', 'Checks still open')}</th></tr></thead>
-      <tbody>${controls.map((c) => { const left = c.checks.filter((k, i) => !work[c.id].checks[i]); return `<tr><th scope="row">${c.id}. ${c[lang]}</th><td>${states[work[c.id].state][lang]}</td><td>${left.length ? `<ul>${left.map((k) => `<li>${k[lang]}</li>`).join('')}</ul>` : ''}</td></tr>`; }).join('')}</tbody>
+      <tbody>${controls.map((c) => { const left = c.checks.filter((k, i) => !work[c.id].checks[i]); return `<tr><th scope="row">${c.id}. ${c[lang]}</th><td>${states[work[c.id].state][lang]}</td><td data-label="${say('البنود الباقية', 'Checks still open')}">${left.length ? `<ul>${left.map((k) => `<li>${k[lang]}</li>`).join('')}</ul>` : ''}</td></tr>`; }).join('')}</tbody>
     </table>
     <p>${say('نسب الأطر متوسط ما وصلت إليه الضوابط التي تخدم متطلباتها، وليست قياسا للالتزام بها.', 'The figures for the frameworks are the average state of the controls behind their requirements. They do not measure compliance.')}</p>`;
 }
@@ -164,7 +168,7 @@ function openFile(file) {
       });
       past = Array.isArray(data.history) ? data.history : [];
       openView('overview');
-      toast(say('فتح الملف', 'The file is open'));
+      toast(say('عاد عملك المحفوظ', 'Your saved work is back'));
     } catch (e) {
       toast(say('تعذرت قراءة الملف، فاختر ملفا حفظته من هذه الأداة', 'The file could not be read. Choose one saved from this tool'));
     }
