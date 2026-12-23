@@ -1,19 +1,14 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="about/logo-dark.svg">
-    <img src="about/logo.svg" height="84" alt="CISDash">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="about/mark.svg" width="36" height="36" alt="" align="center"> CISDash
 
-# CISDash
+<!-- film -->
+![Ten seconds of CISDash: three ticks on one control, then what they come to in PCI DSS, ISO 27001, SWIFT and the CBK framework](about/flow.gif)
+
+Answer once on the CIS Controls and see how much of PCI DSS, ISO 27001, SWIFT and the CBK framework that covers.
+
+**[Open it](https://siteq8.github.io/cisdash/)** | [How it works](https://siteq8.github.io/cisdash/about/) | [بالعربية](#بالعربية)
+<!-- /film -->
 
 A dashboard for the 18 CIS Controls. Tick 59 short checks and it shows the state of each control, a score, the checks still open and how far the work takes you in PCI DSS 4.0.1, ISO/IEC 27001:2022, SWIFT CSCF v2026 and the framework of the Central Bank of Kuwait (CORF 1.0). It runs in the browser, in English and Arabic, and nothing you enter leaves the page.
-
-Use it at https://siteq8.github.io/cisdash/
-
-![The overview with example answers: one ring for each of the 18 controls, and the score above them](about/shot-en.webp)
 
 ## What it shows
 
@@ -52,41 +47,33 @@ Then open http://localhost:8000. There is no build step and nothing to install. 
 - The comparison with the CIS Controls is the author's own analysis, not an official mapping by any of these bodies, and it lists only the requirements that the controls touch. CIS publishes [mappings of its own](https://www.cisecurity.org/cybersecurity-tools/mapping-compliance/mapping-and-compliance-with-the-cis-controls), safeguard by safeguard, PCI DSS and ISO/IEC 27001 among them. The figures do not measure compliance.
 
 <!-- about -->
-## The author and the book
+## In my textbook
 
-<a href="https://cyberingulf.3li.info/"><img src="about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<a href="https://cyberingulf.3li.info/"><img src="about/books-en.webp" width="280" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-CISDash is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+Chapter 4 of my textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/), calls this the crosswalk and follows a bank in Kuwait that answers to nine regimes. In Exercise 4.2 readers build one part of it by hand.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The checks here follow every revision of the CIS Controls, and what the book says about self-assessment follows the checks. It adds:
-
-- One control that serves several requirements, so that the work is done once (chapter 4, Laws, Regulations, and Standards)
-- A score followed from one assessment to the next, not read once and forgotten (chapter 5, Principles of Security Engineering and Risk)
-- The CIS Controls set against what is asked of banks in Kuwait (chapter 17, Financial Services Security)
-
-The [About page](https://siteq8.github.io/cisdash/about/) shows where each of these lands in the book.
+CISDash is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <br clear="both">
 
 <div dir="rtl">
 
-## عن الأداة والكتاب
+## بالعربية
 
-<a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+<!-- film-ar -->
+![عشر ثوان من CISDash، ثلاث علامات أمام ضابط واحد ثم أثرها في PCI DSS وISO 27001 وSWIFT وإطار بنك الكويت المركزي](about/flow-ar.gif)
 
-لوحة متابعة تجيب فيها عن 59 بندا قصيرا من ضوابط CIS، فترى إلى أين وصلت مؤسستك في PCI DSS وISO/IEC 27001 وSWIFT وإطار بنك الكويت المركزي.
+أجب مرة واحدة عن ضوابط CIS، وانظر كم تغطي من PCI DSS وISO 27001 وSWIFT وإطار بنك الكويت المركزي.
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+**[افتحها](https://siteq8.github.io/cisdash/)** | [شرحها](https://siteq8.github.io/cisdash/about/ar/)
+<!-- /film-ar -->
 
-تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+<a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="280" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-ما يتغير من بنود هذه اللوحة بعد كل تعديل في ضوابط CIS يتغير كذلك في قوائم التحقق في آخر فصول الكتاب.
+الفصل الرابع من كتابي [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/) يشرح الربط بين الأطر، ومثاله ضابط المصادقة متعددة العوامل الذي يطبق مرة ويثبت لأكثر من جهة.
 
-- متابعة النتيجة من تقييم إلى الذي يليه بدل تقييم سنوي يقرأ وينسى (الفصل 3، إدارة المخاطر)
-- ضابط واحد يخدم أكثر من متطلب، فيطبق مرة ويحسب مرات (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
-- ما يقابل ضوابط CIS في المتطلبات المفروضة على البنوك في الكويت (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
-
-في [صفحة عن الأداة](https://siteq8.github.io/cisdash/about/ar/) موضع كل إضافة من فصول الكتاب.
+&rlm;CISDash من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 <br clear="both">
 

@@ -254,4 +254,4 @@ $('importFile').addEventListener('change', (e) => { if (e.target.files[0]) openF
 $('langToggle').addEventListener('click', () => setLanguage(say('en', 'ar')));
 
 empty();
-setLanguage('en');
+setLanguage(new URLSearchParams(location.search).get('lang') === 'ar' ? 'ar' : 'en');
