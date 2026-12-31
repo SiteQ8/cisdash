@@ -8,7 +8,7 @@ Answer once on the CIS Controls and see how much of PCI DSS, ISO 27001, SWIFT an
 **[Open it](https://siteq8.github.io/cisdash/)** | [How it works](https://siteq8.github.io/cisdash/about/) | [بالعربية](#بالعربية)
 <!-- /film -->
 
-A dashboard for the 18 CIS Controls. Tick 59 short checks and it shows the state of each control, a score, the checks still open and how far the work takes you in PCI DSS 4.0.1, ISO/IEC 27001:2022, SWIFT CSCF v2026 and the framework of the Central Bank of Kuwait (CORF 1.0). It runs in the browser, in English and Arabic, and nothing you enter leaves the page.
+A dashboard for the 18 CIS Controls. Tick 59 short checks and it shows the state of each control, a score, the checks still open and how far the work takes you in PCI DSS 4.0.1, ISO/IEC 27001:2022, SWIFT CSCF v2027 and the framework of the Central Bank of Kuwait (CORF 1.0). It runs in the browser, in English and Arabic, and nothing you enter leaves the page.
 
 ## What it shows
 

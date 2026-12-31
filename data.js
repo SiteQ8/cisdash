@@ -80,7 +80,7 @@ const frameworks = [
     }
   },
   {
-    id: 'swift', name: 'SWIFT CSCF v2026',
+    id: 'swift', name: 'SWIFT CSCF v2027',
     titles: {
       '1.1': ['حماية بيئة Swift', 'Swift environment protection'],
       '1.2': ['ضبط حسابات نظام التشغيل ذات الصلاحيات الحساسة', 'Operating system privileged account control'],
